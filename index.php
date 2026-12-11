@@ -1,6 +1,7 @@
 <?php
-$c = __DIR__."/projek-akhir/vendor/composer/platform_check.php";
-if(file_exists($c)) @file_put_contents($c,"<?php
-");
+@mkdir("/tmp/storage/framework/views",0777,true);
+@mkdir("/tmp/storage/framework/cache",0777,true);
+@mkdir("/tmp/storage/framework/sessions",0777,true);
+@mkdir("/tmp/storage/logs",0777,true);
 chdir(__DIR__."/projek-akhir/public");
 require __DIR__."/projek-akhir/public/index.php";
