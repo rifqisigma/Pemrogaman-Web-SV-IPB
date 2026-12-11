@@ -1,0 +1,11 @@
+{
+  "name": "nadyanursyazn15/national-wage",
+  "require": {
+    "php": "^8.2"
+  },
+  "scripts": {
+    "post-install-cmd": [
+      "composer install --working-dir=projek-akhir --no-dev --optimize-autoloader"
+    ]
+  }
+}
