@@ -1,0 +1,5 @@
+.git
+node_modules
+projek-akhir/node_modules
+projek-akhir/tests
+projek-akhir/storage/logs/*.log
